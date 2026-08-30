@@ -1,0 +1,4 @@
+Target dependency graph (2 targets)
+Target 'AllExcludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'Interlac-product' in project 'Interlac'
+Target 'Interlac-product' in project 'Interlac' (no dependencies)

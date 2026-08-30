@@ -1,0 +1,79 @@
+{
+  "": {
+    "dependencies": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/Interlac.d",
+    "object": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/Interlac.o",
+    "swift-dependencies": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/primary.swiftdeps"
+  },
+  "/Users/timbestler/Interlac/Sources/Interlac/ContentView.swift": {
+    "object": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/ContentView.swift.o",
+    "swiftmodule": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/ContentView.swiftdeps",
+    "diagnostics": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/ContentView.dia"
+  },
+  "/Users/timbestler/Interlac/Sources/Interlac/Export.swift": {
+    "object": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/Export.swift.o",
+    "swiftmodule": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/Export~partial.swiftmodule",
+    "swift-dependencies": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/Export.swiftdeps",
+    "diagnostics": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/Export.dia"
+  },
+  "/Users/timbestler/Interlac/Sources/Interlac/FileDrop.swift": {
+    "object": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/FileDrop.swift.o",
+    "swiftmodule": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/FileDrop~partial.swiftmodule",
+    "swift-dependencies": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/FileDrop.swiftdeps",
+    "diagnostics": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/FileDrop.dia"
+  },
+  "/Users/timbestler/Interlac/Sources/Interlac/Import.swift": {
+    "object": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/Import.swift.o",
+    "swiftmodule": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/Import~partial.swiftmodule",
+    "swift-dependencies": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/Import.swiftdeps",
+    "diagnostics": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/Import.dia"
+  },
+  "/Users/timbestler/Interlac/Sources/Interlac/InterlacAlphabet.swift": {
+    "object": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacAlphabet.swift.o",
+    "swiftmodule": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacAlphabet~partial.swiftmodule",
+    "swift-dependencies": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacAlphabet.swiftdeps",
+    "diagnostics": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacAlphabet.dia"
+  },
+  "/Users/timbestler/Interlac/Sources/Interlac/InterlacEngine.swift": {
+    "object": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacEngine.swift.o",
+    "swiftmodule": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacEngine~partial.swiftmodule",
+    "swift-dependencies": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacEngine.swiftdeps",
+    "diagnostics": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacEngine.dia"
+  },
+  "/Users/timbestler/Interlac/Sources/Interlac/InterlacFont.swift": {
+    "object": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacFont.swift.o",
+    "swiftmodule": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacFont~partial.swiftmodule",
+    "swift-dependencies": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacFont.swiftdeps",
+    "diagnostics": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacFont.dia"
+  },
+  "/Users/timbestler/Interlac/Sources/Interlac/InterlacRenderer.swift": {
+    "object": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacRenderer.swift.o",
+    "swiftmodule": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacRenderer~partial.swiftmodule",
+    "swift-dependencies": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacRenderer.swiftdeps",
+    "diagnostics": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacRenderer.dia"
+  },
+  "/Users/timbestler/Interlac/Sources/Interlac/InterlacText.swift": {
+    "object": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacText.swift.o",
+    "swiftmodule": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacText~partial.swiftmodule",
+    "swift-dependencies": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacText.swiftdeps",
+    "diagnostics": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacText.dia"
+  },
+  "/Users/timbestler/Interlac/Sources/Interlac/InterlacUnicodeOutlines.swift": {
+    "object": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacUnicodeOutlines.swift.o",
+    "swiftmodule": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacUnicodeOutlines~partial.swiftmodule",
+    "swift-dependencies": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacUnicodeOutlines.swiftdeps",
+    "diagnostics": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/InterlacUnicodeOutlines.dia"
+  },
+  "/Users/timbestler/Interlac/Sources/Interlac/MainEntry.swift": {
+    "object": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/MainEntry.swift.o",
+    "swiftmodule": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/MainEntry~partial.swiftmodule",
+    "swift-dependencies": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/MainEntry.swiftdeps",
+    "diagnostics": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/MainEntry.dia"
+  },
+  "/Users/timbestler/Interlac/Sources/Interlac/Theme.swift": {
+    "object": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/Theme.swift.o",
+    "swiftmodule": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/Theme~partial.swiftmodule",
+    "swift-dependencies": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/Theme.swiftdeps",
+    "diagnostics": "/Users/timbestler/Interlac/.build/arm64-apple-macosx/release/Interlac.build/Theme.dia"
+  }
+}

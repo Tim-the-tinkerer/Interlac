@@ -1,0 +1,109 @@
+{
+  "" : {
+    "diagnostics" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Interlac-primary.dia",
+    "emit-module-dependencies" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Interlac-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Interlac-primary-emit-module.dia",
+    "pch" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Interlac-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Interlac-primary.swiftdeps"
+  },
+  "/Users/timbestler/Interlac/Sources/Interlac/ContentView.swift" : {
+    "const-values" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/timbestler/Interlac/Sources/Interlac/Export.swift" : {
+    "const-values" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Export.swiftconstvalues",
+    "dependencies" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Export.d",
+    "diagnostics" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Export.dia",
+    "index-unit-output-path" : "/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Export.o",
+    "llvm-bc" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Export.bc",
+    "object" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Export.o",
+    "swift-dependencies" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Export.swiftdeps",
+    "swiftmodule" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Export~partial.swiftmodule"
+  },
+  "/Users/timbestler/Interlac/Sources/Interlac/Import.swift" : {
+    "const-values" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Import.swiftconstvalues",
+    "dependencies" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Import.d",
+    "diagnostics" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Import.dia",
+    "index-unit-output-path" : "/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Import.o",
+    "llvm-bc" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Import.bc",
+    "object" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Import.o",
+    "swift-dependencies" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Import.swiftdeps",
+    "swiftmodule" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Import~partial.swiftmodule"
+  },
+  "/Users/timbestler/Interlac/Sources/Interlac/InterlacAlphabet.swift" : {
+    "const-values" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacAlphabet.swiftconstvalues",
+    "dependencies" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacAlphabet.d",
+    "diagnostics" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacAlphabet.dia",
+    "index-unit-output-path" : "/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacAlphabet.o",
+    "llvm-bc" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacAlphabet.bc",
+    "object" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacAlphabet.o",
+    "swift-dependencies" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacAlphabet.swiftdeps",
+    "swiftmodule" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacAlphabet~partial.swiftmodule"
+  },
+  "/Users/timbestler/Interlac/Sources/Interlac/InterlacEngine.swift" : {
+    "const-values" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacEngine.swiftconstvalues",
+    "dependencies" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacEngine.d",
+    "diagnostics" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacEngine.dia",
+    "index-unit-output-path" : "/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacEngine.o",
+    "llvm-bc" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacEngine.bc",
+    "object" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacEngine.o",
+    "swift-dependencies" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacEngine.swiftdeps",
+    "swiftmodule" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacEngine~partial.swiftmodule"
+  },
+  "/Users/timbestler/Interlac/Sources/Interlac/InterlacFont.swift" : {
+    "const-values" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacFont.swiftconstvalues",
+    "dependencies" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacFont.d",
+    "diagnostics" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacFont.dia",
+    "index-unit-output-path" : "/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacFont.o",
+    "llvm-bc" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacFont.bc",
+    "object" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacFont.o",
+    "swift-dependencies" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacFont.swiftdeps",
+    "swiftmodule" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacFont~partial.swiftmodule"
+  },
+  "/Users/timbestler/Interlac/Sources/Interlac/InterlacRenderer.swift" : {
+    "const-values" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacRenderer.swiftconstvalues",
+    "dependencies" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacRenderer.d",
+    "diagnostics" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacRenderer.dia",
+    "index-unit-output-path" : "/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacRenderer.o",
+    "llvm-bc" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacRenderer.bc",
+    "object" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacRenderer.o",
+    "swift-dependencies" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacRenderer.swiftdeps",
+    "swiftmodule" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacRenderer~partial.swiftmodule"
+  },
+  "/Users/timbestler/Interlac/Sources/Interlac/InterlacText.swift" : {
+    "const-values" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacText.swiftconstvalues",
+    "dependencies" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacText.d",
+    "diagnostics" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacText.dia",
+    "index-unit-output-path" : "/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacText.o",
+    "llvm-bc" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacText.bc",
+    "object" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacText.o",
+    "swift-dependencies" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacText.swiftdeps",
+    "swiftmodule" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/InterlacText~partial.swiftmodule"
+  },
+  "/Users/timbestler/Interlac/Sources/Interlac/MainEntry.swift" : {
+    "const-values" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/MainEntry.swiftconstvalues",
+    "dependencies" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/MainEntry.d",
+    "diagnostics" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/MainEntry.dia",
+    "index-unit-output-path" : "/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/MainEntry.o",
+    "llvm-bc" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/MainEntry.bc",
+    "object" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/MainEntry.o",
+    "swift-dependencies" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/MainEntry.swiftdeps",
+    "swiftmodule" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/MainEntry~partial.swiftmodule"
+  },
+  "/Users/timbestler/Interlac/Sources/Interlac/Theme.swift" : {
+    "const-values" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Theme.swiftconstvalues",
+    "dependencies" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Theme.d",
+    "diagnostics" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Theme.dia",
+    "index-unit-output-path" : "/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Theme.o",
+    "llvm-bc" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Theme.bc",
+    "object" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Theme.o",
+    "swift-dependencies" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Theme.swiftdeps",
+    "swiftmodule" : "/Users/timbestler/Interlac/.build/out/Intermediates.noindex/Interlac.build/Debug/Interlac-p.build/Objects-normal/arm64/Theme~partial.swiftmodule"
+  }
+}

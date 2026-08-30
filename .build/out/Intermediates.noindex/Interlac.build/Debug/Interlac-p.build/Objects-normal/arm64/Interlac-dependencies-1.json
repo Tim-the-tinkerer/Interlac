@@ -1,0 +1,679 @@
+[
+  {
+    "isFramework" : true,
+    "moduleName" : "Accessibility",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/Accessibility-Z5DY8L6PV2T9.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "AppKit",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/AppKit-YPL699KQMW67.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "ColorSync",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/ColorSync-2W65F78UK28CC.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "Combine",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/Combine-2QU8533D98ZEP.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreAudio",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudio-QVK4X1PFHOBB.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreData",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreData-3T7UB1MBXB9XG.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreFoundation",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreFoundation-X5A96Y9U6J1M.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreGraphics",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreGraphics-18XKFFEWEU2GF.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreImage",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreImage-2QHAH2YO93N5L.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreMedia",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMedia-33SDKDBDJZ06J.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreText",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreText-125TDNNEYUPR5.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreTransferable",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreTransferable-3G9V177APNSII.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreVideo",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreVideo-24D0Q87BGAX0X.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Darwin",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/Darwin-3NOP3SWCGSXT0.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "DataDetection",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/DataDetection-3AEFQTUBLE352.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "DeveloperToolsSupport",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/DeveloperToolsSupport-1Y5LYY6D8KE3S.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Dispatch",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/Dispatch-16KO7A1BMIYL.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "Foundation",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/Foundation-QXRBO440F5YX.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "IOKit",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/IOKit-2NZNVSFE93WKP.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "ImageIO",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/ImageIO-3RN5CZ1TWZ1GP.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Metal",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/Metal-YFIZA3VRE4YE.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "OSLog",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/OSLog-23V9MNPXGPX9S.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "ObjectiveC",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/ObjectiveC-N5L5AEN6GKXK.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Observation",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/Observation-2AMWAMHCW9EBF.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "QuartzCore",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/QuartzCore-67MY4XTQDA4L.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Spatial",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/Spatial-1B6ALTKG1CXSE.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Swift",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/Swift-LM3K59ZWMP03.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "SwiftOnoneSupport",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftOnoneSupport-1TY9CZ5V37MT1.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "SwiftUI",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUI-674E2S0OGGXS.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "SwiftUICore",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUICore-3KBQM7A0UV8W0.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "Symbols",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/Symbols-267N9PTC8S8D3.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Synchronization",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/Synchronization-2XSG7IJB6KW5Z.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "System",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/System-3CWXC1DM5COWA.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "UniformTypeIdentifiers",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/UniformTypeIdentifiers-24CMC9NWVKVT4.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "XPC",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/XPC-3G73AKG597PJI.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_Builtin_float",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_float-L2LE7P2A32F5.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_Concurrency",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/_Concurrency-7Z95Y18SAOBF.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation1",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation1-OMLS0AMRLPFG.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation2",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation2-2PDQJ0P7ESGIS.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation3",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation3-1JW5OMINVI00E.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_StringProcessing",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/_StringProcessing-P0I48YGBRALK.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "os",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/os-1G09BB2WTH7DP.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "simd",
+    "modulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/simd-1U2T1Z0E0RT81.swiftmodule"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/Accessibility.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/Accessibility-BGRPWK28UG272KWOPBFR25BE3.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Accessibility"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/AppKit.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/AppKit-89WGKOORBSNLGEXMTCVI1X94Z.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "AppKit"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/ApplicationServices.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/ApplicationServices-C5X4UTSVDLPIWBQN4YZZOQUDB.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ApplicationServices"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CFNetwork.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/CFNetwork-DT1VX5SRIHL1N7STB2W8P6HCC.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CFNetwork"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/cups.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/CUPS-UCNJT6CH5594GRNTNOZJCXS1.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CUPS"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/ColorSync.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/ColorSync-IHYK9SILJ6XMEXVMCF3RAFNA.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ColorSync"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreAudio.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudio-AP5C76QUOBU159XCJ05OVOXIY.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreAudio"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreAudioTypes.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudioTypes-8GU55ATS4IP710WFOU3MC87RJ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreAudioTypes"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreData.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreData-F4O1XT5N0C7T1X5Z8FFUFA0PE.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreData"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreFoundation.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreFoundation-6LDCIQH301XH4C0SHP88PX3I0.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreFoundation"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreGraphics.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreGraphics-BJITJ2X1O79PSWELJLXQX2FQ3.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreGraphics"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreImage.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreImage-E2OUFG5KHBHK755GAOMY2MH7K.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreImage"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreMedia.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMedia-19RNF6CS7J3NVXVN21MPKWRXX.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreMedia"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreServices.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreServices-VCA9WL506IZXNFPR0P0VUWEZ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreServices"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreText.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreText-6I6P3CJ6ULEWP6K35KOB6197Y.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreText"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreTransferable.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreTransferable-6NO8ZAIWKCIM49RLEB6G47GZQ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreTransferable"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/CoreVideo.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreVideo-EXRCL0MNQEEW9QNZNSBJAOVIT.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreVideo"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/Darwin.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/Darwin-A0BBEB5D9K7M3SCY5EVZA9F5R.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Darwin"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/DataDetection.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/DataDetection-9PZCYI5D9NRPBUTBCBVO209KD.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "DataDetection"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/DeveloperToolsSupport.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/DeveloperToolsSupport-ABW6RPJMZG6CAY9C2FHM0LWPL.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "DeveloperToolsSupport"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/DiskArbitration.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/DiskArbitration-55A2Y8TSU6CMN12I55SOSLQAH.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "DiskArbitration"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/dispatch.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/Dispatch-8SBWG44WN8QZACVKRF1V6Y9DE.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Dispatch"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/Foundation.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/Foundation-5R5B3M88T4Q0QFWE90GHFR51P.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Foundation"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/IOKit.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/IOKit-EP9OR66O5CYAYS7NWWXSR5AR.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "IOKit"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/IOSurface.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/IOSurface-BCT83P4CZ6MEVE2HRSNYO812U.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "IOSurface"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/ImageIO.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/ImageIO-5R99EDGJ8XGXGKYALPHUM1SIO.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ImageIO"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/DarwinBasic.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/MachO-7C82GAEX2I0M7FWAGJL5F5CQ7.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "MachO"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/Metal.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/Metal-3G35084CL754L1UBGZ1785P24.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Metal"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/OSLog.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/OSLog-6KUWD7LPGEZ5VDYG394GQAJRD.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "OSLog"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/ObjectiveC.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/ObjectiveC-9GC15LLZ1DBZVZMGD1QQE24OS.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ObjectiveC"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/OpenGL.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/OpenGL-32385Z7FE4LHQK578KV1QSYKD.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "OpenGL"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/QuartzCore.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/QuartzCore-EUG92IFYPJA46CHTBU03ULP5O.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "QuartzCore"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/Security.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/Security-30J7FUGZ1RXAZUSUL4VXLRS0Y.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Security"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/Spatial\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/Spatial-92ZE3ZYE1H9EPZQV0Y57ZWPWR.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Spatial"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/lib\/swift\/shims\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftShims-CBL3PRQ9IVG629W9VRGW98OE8.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "SwiftShims"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/SwiftUI.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUI-4TIDTY1NMMN57Y0CFI4W8KHHQ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "SwiftUI"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/SwiftUICore.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUICore-EMO2OB25WZ7BQAFYSTGB9PV5F.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "SwiftUICore"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/Symbols.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/Symbols-AB8RQG0JACUK4VUSSZZR1XCYE.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Symbols"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/System\/Library\/Frameworks\/UniformTypeIdentifiers.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/UniformTypeIdentifiers-53YYVKA2X6PDIAYWBESGZ2CKO.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "UniformTypeIdentifiers"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/xpc.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/XPC-AK4M1WK41S3PM2IB98AGS23U9.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "XPC"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/DarwinFoundation1.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/_AvailabilityInternal-6GFGN2W3HASRH63SFTLQ0LC00.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_AvailabilityInternal"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_float-1NXRZBRXQVH8OVSIQHPI38DY9.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_float"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_intrinsics-2GLB1NEEJPDLVJEHLKLNVGZRS.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_intrinsics"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_inttypes-3G4N65Z2A5OPITPTOVTJGNPCG.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_inttypes"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_limits-8OCVHVQ4H41VRZMACVVGNJ0MZ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_limits"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdarg-ATRB4CACW1G4FZMRJI75VMIBC.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdarg"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdatomic-EPD9T2HGMH7N3TODOZCM8WRFF.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdatomic"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdbool-E2ZCW5MXZR8H2GE50W3D3S5IM.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdbool"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stddef-278L5FTXSBTCXWIH1PAGQE7YX.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stddef"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdint-AN08W8I3RMX3YS2JJ4TEPH80M.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdint"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_tgmath-MFQLLA5KI8QKC0RBA1SVLCUE.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_tgmath"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/DarwinFoundation1.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation1-ID5B25LZSR1KB85M264ZC5HH.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation1"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/DarwinFoundation2.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation2-EAJL2JMO5XYKJE34C4J6YYPLI.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation2"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/DarwinFoundation3.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation3-ANMVGDOST65DM06CRY2KE4FXP.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation3"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/lib\/swift\/shims\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/_SwiftConcurrencyShims-BH8G3D30G2A86J7CNBTNJP7N4.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_SwiftConcurrencyShims"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/launch.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/launch-6R99GZOXDQ5RNYMAYEM17IRUA.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "launch"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/libDER\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/libDER-7RZXSZ8SC8YCBNAT74YKPEPVL.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "libDER"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/libkern.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/libkern-83QGWVLZA1UVDSW6G4EF46EUZ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "libkern"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/os.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/os-2C0ZSH6CGHN9D8SLQVUBZLUUR.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "os"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/os.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/os_object-4K1P67HM486QSOT1I695LUXQZ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "os_object"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/os.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/os_workgroup-45GIXTHTSISUM00LG1YKWZG97.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "os_workgroup"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/ptrauth-AFU4GGEB2VZXDEPOMC2A16PS4.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ptrauth"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/ptrcheck-1108TDRWKDYS1X3ZIZMZHGTA1.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ptrcheck"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/simd\/module.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/simd-7K4L50IXMIDATXHUL0FSX4KLI.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "simd"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/c_standard_library.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/string_h-3EEU9D0QR817B4YS5RYRZOKGP.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "string_h"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.0.sdk\/usr\/include\/DarwinFoundation2.modulemap",
+    "clangModulePath" : "\/Users\/timbestler\/Interlac\/.build\/out\/SDKExplicitPrecompiledModules\/sys_types-2HG9A3N0AEDFQZUQXWRUV2HIV.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "sys_types"
+  }
+]
